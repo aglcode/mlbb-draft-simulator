@@ -1,0 +1,3026 @@
+[
+  {
+    "id": "he001",
+    "name": "MIYA",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 30,
+      "mid": 60,
+      "late": 100
+    },
+    "strengths": [
+      "Finisher/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he088",
+      "he130",
+      "he031"
+    ]
+  },
+  {
+    "id": "he002",
+    "name": "BALMOND",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/93/Hero021-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Damage/Regen"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he099",
+      "he003",
+      "he127"
+    ]
+  },
+  {
+    "id": "he003",
+    "name": "SABER",
+    "role": "Assassin",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/87/Hero031-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Charge/Finisher"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he024",
+      "he122",
+      "he021"
+    ]
+  },
+  {
+    "id": "he004",
+    "name": "ALICE",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/fd/Hero041-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Charge/Regen"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he104",
+      "he093",
+      "he006"
+    ]
+  },
+  {
+    "id": "he005",
+    "name": "NANA",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c3/Hero051-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Poke/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he046",
+      "he020",
+      "he114"
+    ]
+  },
+  {
+    "id": "he006",
+    "name": "TIGREAL",
+    "role": "Tank",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f2/Hero061-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 60,
+      "mid": 80,
+      "late": 90
+    },
+    "strengths": [
+      "Crowd Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he016",
+      "he034",
+      "he015"
+    ]
+  },
+  {
+    "id": "he007",
+    "name": "ALUCARD",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c7/Hero071-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Chase/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he027",
+      "he024",
+      "he102"
+    ]
+  },
+  {
+    "id": "he008",
+    "name": "KARINA",
+    "role": "Assassin",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8a/Hero081-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Finisher/Magic Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he024",
+      "he071",
+      "he051"
+    ]
+  },
+  {
+    "id": "he009",
+    "name": "AKAI",
+    "role": "Tank",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/be/Hero091-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Guard/Crowd Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he045",
+      "he007",
+      "he121"
+    ]
+  },
+  {
+    "id": "he010",
+    "name": "FRANCO",
+    "role": "Tank",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/25/Hero101-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Initiator/Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he048",
+      "he055",
+      "he112"
+    ]
+  },
+  {
+    "id": "he011",
+    "name": "BANE",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/e7/Hero111-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Push/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he087",
+      "he070",
+      "he106"
+    ]
+  },
+  {
+    "id": "he012",
+    "name": "BRUNO",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f9/Hero121-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 30,
+      "mid": 60,
+      "late": 100
+    },
+    "strengths": [
+      "Finisher/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he017",
+      "he089",
+      "he065"
+    ]
+  },
+  {
+    "id": "he013",
+    "name": "CLINT",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/Hero131-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 30,
+      "mid": 60,
+      "late": 100
+    },
+    "strengths": [
+      "Finisher/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he020",
+      "he008",
+      "he070"
+    ]
+  },
+  {
+    "id": "he014",
+    "name": "RAFAELA",
+    "role": "Support",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5e/Hero141-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Regen/Guard"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he024",
+      "he057",
+      "he004"
+    ]
+  },
+  {
+    "id": "he015",
+    "name": "EUDORA",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/2a/Hero151-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Control/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he118",
+      "he043",
+      "he112"
+    ]
+  },
+  {
+    "id": "he016",
+    "name": "ZILONG",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5f/Hero161-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Chase/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he048",
+      "he083",
+      "he017"
+    ]
+  },
+  {
+    "id": "he017",
+    "name": "FANNY",
+    "role": "Assassin",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/78/Hero171-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 100,
+      "mid": 70,
+      "late": 30
+    },
+    "strengths": [
+      "Chase/Finisher"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he104",
+      "he079",
+      "he093"
+    ]
+  },
+  {
+    "id": "he018",
+    "name": "LAYLA",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/02/Hero181-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 30,
+      "mid": 60,
+      "late": 100
+    },
+    "strengths": [
+      "Finisher/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he048",
+      "he014",
+      "he060"
+    ]
+  },
+  {
+    "id": "he019",
+    "name": "MINOTAUR",
+    "role": "Tank",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/08/Hero191-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Crowd Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he020",
+      "he032",
+      "he078"
+    ]
+  },
+  {
+    "id": "he020",
+    "name": "LOLITA",
+    "role": "Support",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/17/Hero201-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Guard/Crowd Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he033",
+      "he061",
+      "he011"
+    ]
+  },
+  {
+    "id": "he021",
+    "name": "HAYABUSA",
+    "role": "Assassin",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Hero211-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Chase/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he109",
+      "he125",
+      "he101"
+    ]
+  },
+  {
+    "id": "he022",
+    "name": "FREYA",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/4e/Hero221-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Chase/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he020",
+      "he073",
+      "he102"
+    ]
+  },
+  {
+    "id": "he023",
+    "name": "GORD",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/27/Hero231-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Poke/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he099",
+      "he020",
+      "he106"
+    ]
+  },
+  {
+    "id": "he024",
+    "name": "NATALIA",
+    "role": "Assassin",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/6a/Hero241-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Chase/Finisher"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he069",
+      "he084",
+      "he023"
+    ]
+  },
+  {
+    "id": "he025",
+    "name": "KAGURA",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ef/Hero251-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Poke/Finisher"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he020",
+      "he069",
+      "he083"
+    ]
+  },
+  {
+    "id": "he026",
+    "name": "CHOU",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a9/Hero261-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Chase/Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he083",
+      "he017",
+      "he023"
+    ]
+  },
+  {
+    "id": "he027",
+    "name": "SUN",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/fe/Hero271-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Push/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he088",
+      "he123",
+      "he054"
+    ]
+  },
+  {
+    "id": "he028",
+    "name": "ALPHA",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/3/38/Hero281-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Charge/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he099",
+      "he106",
+      "he046"
+    ]
+  },
+  {
+    "id": "he029",
+    "name": "RUBY",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1d/Hero291-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Crowd Control/Regen"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he027",
+      "he104",
+      "he045"
+    ]
+  },
+  {
+    "id": "he030",
+    "name": "YI SUN-SHIN",
+    "role": "Assassin",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ed/Hero301-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Finisher/Chase"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he028",
+      "he005",
+      "he089"
+    ]
+  },
+  {
+    "id": "he031",
+    "name": "MOSKOV",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/2e/Hero311-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 30,
+      "mid": 60,
+      "late": 100
+    },
+    "strengths": [
+      "Finisher/Chase"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he104",
+      "he118",
+      "he017"
+    ]
+  },
+  {
+    "id": "he032",
+    "name": "JOHNSON",
+    "role": "Tank",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/Hero321-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Support/Crowd Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he018",
+      "he016",
+      "he110"
+    ]
+  },
+  {
+    "id": "he033",
+    "name": "CYCLOPS",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/96/Hero331-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Poke/Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he024",
+      "he118",
+      "he132"
+    ]
+  },
+  {
+    "id": "he034",
+    "name": "ESTES",
+    "role": "Support",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/92/Hero341-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Regen/Guard"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he076",
+      "he004",
+      "he033"
+    ]
+  },
+  {
+    "id": "he035",
+    "name": "HILDA",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/11/Hero351-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Damage/Regen"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he122",
+      "he079",
+      "he043"
+    ]
+  },
+  {
+    "id": "he036",
+    "name": "AURORA",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/2c/Hero361-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Crowd Control/Poke"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he020",
+      "he046",
+      "he124"
+    ]
+  },
+  {
+    "id": "he037",
+    "name": "LAPU-LAPU",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ee/Hero371-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Chase/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he045",
+      "he094",
+      "he093"
+    ]
+  },
+  {
+    "id": "he038",
+    "name": "VEXANA",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/6d/Hero381-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Poke/Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he104",
+      "he020",
+      "he050"
+    ]
+  },
+  {
+    "id": "he039",
+    "name": "ROGER",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/97/Hero391-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Finisher/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he045",
+      "he042",
+      "he056"
+    ]
+  },
+  {
+    "id": "he040",
+    "name": "KARRIE",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/de/Hero401-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 30,
+      "mid": 60,
+      "late": 100
+    },
+    "strengths": [
+      "Finisher/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he004",
+      "he067",
+      "he081"
+    ]
+  },
+  {
+    "id": "he041",
+    "name": "GATOTKACA",
+    "role": "Tank",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Hero411-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Crowd Control/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he001",
+      "he046",
+      "he016"
+    ]
+  },
+  {
+    "id": "he042",
+    "name": "HARLEY",
+    "role": "Assassin",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/92/Hero421-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Burst/Poke"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he069",
+      "he101",
+      "he057"
+    ]
+  },
+  {
+    "id": "he043",
+    "name": "IRITHEL",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/58/Hero431-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 30,
+      "mid": 60,
+      "late": 100
+    },
+    "strengths": [
+      "Finisher/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he089",
+      "he132",
+      "he097"
+    ]
+  },
+  {
+    "id": "he044",
+    "name": "GROCK",
+    "role": "Tank",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/dd/Hero441-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Crowd Control/Initiator"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he078",
+      "he094",
+      "he018"
+    ]
+  },
+  {
+    "id": "he045",
+    "name": "ARGUS",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c7/Hero451-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Charge/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he088",
+      "he003",
+      "he074"
+    ]
+  },
+  {
+    "id": "he046",
+    "name": "ODETTE",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a9/Hero461-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Burst/Poke"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he102",
+      "he062",
+      "he073"
+    ]
+  },
+  {
+    "id": "he047",
+    "name": "LANCELOT",
+    "role": "Assassin",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/29/Hero471-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 80,
+      "mid": 90,
+      "late": 40
+    },
+    "strengths": [
+      "Chase/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he093",
+      "he028",
+      "he113"
+    ]
+  },
+  {
+    "id": "he048",
+    "name": "DIGGIE",
+    "role": "Support",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Hero481-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Guard/Poke"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he093",
+      "he004",
+      "he006"
+    ]
+  },
+  {
+    "id": "he049",
+    "name": "HYLOS",
+    "role": "Tank",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/0c/Hero491-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Guard/Initiator"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he015",
+      "he099",
+      "he018"
+    ]
+  },
+  {
+    "id": "he050",
+    "name": "ZHASK",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/54/Hero501-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Chase/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he020",
+      "he048",
+      "he120"
+    ]
+  },
+  {
+    "id": "he051",
+    "name": "HELCURT",
+    "role": "Assassin",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/eb/Hero511-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Push/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he069",
+      "he023",
+      "he057"
+    ]
+  },
+  {
+    "id": "he052",
+    "name": "PHARSA",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ef/Hero521-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Burst/Poke"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he020",
+      "he057",
+      "he101"
+    ]
+  },
+  {
+    "id": "he053",
+    "name": "LESLEY",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/82/Hero531-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 30,
+      "mid": 60,
+      "late": 100
+    },
+    "strengths": [
+      "Finisher/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he065",
+      "he132",
+      "he070"
+    ]
+  },
+  {
+    "id": "he054",
+    "name": "JAWHEAD",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1c/Hero541-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Charge/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he016",
+      "he122",
+      "he120"
+    ]
+  },
+  {
+    "id": "he055",
+    "name": "ANGELA",
+    "role": "Support",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/13/Hero551-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Guard/Support"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he004",
+      "he132",
+      "he076"
+    ]
+  },
+  {
+    "id": "he056",
+    "name": "GUSION",
+    "role": "Assassin",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/94/Hero561-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 90,
+      "mid": 100,
+      "late": 50
+    },
+    "strengths": [
+      "Burst/Magic Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he024",
+      "he083",
+      "he109"
+    ]
+  },
+  {
+    "id": "he057",
+    "name": "VALIR",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/60/Hero571-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Damage/Guard"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he099",
+      "he117",
+      "he072"
+    ]
+  },
+  {
+    "id": "he058",
+    "name": "MARTIS",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/ac/Hero581-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Finisher/Charge"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he124",
+      "he031",
+      "he131"
+    ]
+  },
+  {
+    "id": "he059",
+    "name": "URANUS",
+    "role": "Tank",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/ba/Hero591-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Regen"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he045",
+      "he043",
+      "he030"
+    ]
+  },
+  {
+    "id": "he060",
+    "name": "HANABI",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/ff/Hero601-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 30,
+      "mid": 60,
+      "late": 100
+    },
+    "strengths": [
+      "Finisher/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he094",
+      "he099",
+      "he009"
+    ]
+  },
+  {
+    "id": "he061",
+    "name": "CHANG'E",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5c/Hero611-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Poke/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he048",
+      "he002",
+      "he088"
+    ]
+  },
+  {
+    "id": "he062",
+    "name": "KAJA",
+    "role": "Support",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/28/Hero621-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Control/Charge"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he089",
+      "he070",
+      "he037"
+    ]
+  },
+  {
+    "id": "he063",
+    "name": "SELENA",
+    "role": "Assassin",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/d4/Hero631-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Initiator/Finisher"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he083",
+      "he113",
+      "he028"
+    ]
+  },
+  {
+    "id": "he064",
+    "name": "ALDOUS",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/95/Hero641-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 20,
+      "mid": 50,
+      "late": 100
+    },
+    "strengths": [
+      "Burst/Support"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he027",
+      "he051",
+      "he069"
+    ]
+  },
+  {
+    "id": "he065",
+    "name": "CLAUDE",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/29/Hero651-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 30,
+      "mid": 60,
+      "late": 100
+    },
+    "strengths": [
+      "Burst/Chase"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he020",
+      "he061",
+      "he121"
+    ]
+  },
+  {
+    "id": "he066",
+    "name": "VALE",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/fb/Hero661-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Burst/Crowd Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he046",
+      "he034",
+      "he014"
+    ]
+  },
+  {
+    "id": "he067",
+    "name": "LEOMORD",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/88/Hero671-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Chase/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he020",
+      "he070",
+      "he094"
+    ]
+  },
+  {
+    "id": "he068",
+    "name": "LUNOX",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f6/Hero681-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Burst/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he104",
+      "he081",
+      "he024"
+    ]
+  },
+  {
+    "id": "he069",
+    "name": "HANZO",
+    "role": "Assassin",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f4/Hero691-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Burst/Poke"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he048",
+      "he020",
+      "he121"
+    ]
+  },
+  {
+    "id": "he070",
+    "name": "BELERICK",
+    "role": "Tank",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/d7/Hero701-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Crowd Control/Regen"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he001",
+      "he114",
+      "he032"
+    ]
+  },
+  {
+    "id": "he071",
+    "name": "KIMMY",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/15/Hero711-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 30,
+      "mid": 60,
+      "late": 100
+    },
+    "strengths": [
+      "Damage/Magic Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he027",
+      "he049",
+      "he069"
+    ]
+  },
+  {
+    "id": "he072",
+    "name": "THAMUZ",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/17/Hero721-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Chase/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he004",
+      "he088",
+      "he046"
+    ]
+  },
+  {
+    "id": "he073",
+    "name": "HARITH",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5a/Hero731-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Chase/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he020",
+      "he025",
+      "he024"
+    ]
+  },
+  {
+    "id": "he074",
+    "name": "MINSITTHAR",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1e/Hero741-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Initiator/Crowd Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he022",
+      "he106",
+      "he073"
+    ]
+  },
+  {
+    "id": "he075",
+    "name": "KADITA",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/46/Hero751-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Burst/Charge"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he020",
+      "he121",
+      "he032"
+    ]
+  },
+  {
+    "id": "he076",
+    "name": "FARAMIS",
+    "role": "Support",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/3/34/Hero761-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Guard/Charge"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he104",
+      "he027",
+      "he089"
+    ]
+  },
+  {
+    "id": "he077",
+    "name": "BADANG",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a4/Hero771-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Charge/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he017",
+      "he027",
+      "he113"
+    ]
+  },
+  {
+    "id": "he078",
+    "name": "KHUFRA",
+    "role": "Tank",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cd/Hero781-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Initiator/Crowd Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he103",
+      "he007",
+      "he080"
+    ]
+  },
+  {
+    "id": "he079",
+    "name": "GRANGER",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/7c/Hero791-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 80,
+      "mid": 60,
+      "late": 50
+    },
+    "strengths": [
+      "Burst/Finisher"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he008",
+      "he105",
+      "he060"
+    ]
+  },
+  {
+    "id": "he080",
+    "name": "GUINEVERE",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f1/Hero801-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Burst/Magic Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he108",
+      "he116",
+      "he068"
+    ]
+  },
+  {
+    "id": "he081",
+    "name": "ESMERALDA",
+    "role": "Tank",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/88/Hero811-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Regen/Mixed Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he020",
+      "he045",
+      "he132"
+    ]
+  },
+  {
+    "id": "he082",
+    "name": "TERIZLA",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/ab/Hero821-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Burst/Crowd Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he088",
+      "he045",
+      "he106"
+    ]
+  },
+  {
+    "id": "he083",
+    "name": "X.BORG",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/7a/Hero831-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Regen/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he099",
+      "he087",
+      "he082"
+    ]
+  },
+  {
+    "id": "he084",
+    "name": "LING",
+    "role": "Assassin",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/ca/Hero841-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Chase/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he069",
+      "he104",
+      "he093"
+    ]
+  },
+  {
+    "id": "he085",
+    "name": "DYRROTH",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/62/Hero851-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Charge/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he059",
+      "he031",
+      "he110"
+    ]
+  },
+  {
+    "id": "he086",
+    "name": "LYLIA",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a4/Hero861-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Push/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he099",
+      "he028",
+      "he032"
+    ]
+  },
+  {
+    "id": "he087",
+    "name": "BAXIA",
+    "role": "Tank",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/09/Hero871-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Support/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he130",
+      "he074",
+      "he050"
+    ]
+  },
+  {
+    "id": "he088",
+    "name": "MASHA",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c5/Hero881-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Push/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he095",
+      "he080",
+      "he119"
+    ]
+  },
+  {
+    "id": "he089",
+    "name": "WANWAN",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/24/Hero891-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 30,
+      "mid": 60,
+      "late": 100
+    },
+    "strengths": [
+      "Finisher/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he093",
+      "he113",
+      "he121"
+    ]
+  },
+  {
+    "id": "he090",
+    "name": "SILVANNA",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/40/Hero901-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Initiator/Magic Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he112",
+      "he110",
+      "he109"
+    ]
+  },
+  {
+    "id": "he091",
+    "name": "CECILION",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/85/Hero911-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Poke/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he020",
+      "he099",
+      "he106"
+    ]
+  },
+  {
+    "id": "he092",
+    "name": "CARMILLA",
+    "role": "Support",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/23/Hero921-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Crowd Control/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he094",
+      "he104",
+      "he108"
+    ]
+  },
+  {
+    "id": "he093",
+    "name": "ATLAS",
+    "role": "Tank",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/6e/Hero931-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Crowd Control/Initiator"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he018",
+      "he094",
+      "he034"
+    ]
+  },
+  {
+    "id": "he094",
+    "name": "POPOL AND KUPA",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/ab/Hero941-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 30,
+      "mid": 60,
+      "late": 100
+    },
+    "strengths": [
+      "Push/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he088",
+      "he073",
+      "he042"
+    ]
+  },
+  {
+    "id": "he095",
+    "name": "YU ZHONG",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/53/Hero951-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Regen/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he104",
+      "he093",
+      "he092"
+    ]
+  },
+  {
+    "id": "he096",
+    "name": "LUO YI",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f0/Hero961-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Support/Crowd Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he034",
+      "he094",
+      "he049"
+    ]
+  },
+  {
+    "id": "he097",
+    "name": "BENEDETTA",
+    "role": "Assassin",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/47/Hero971-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Chase/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he028",
+      "he093",
+      "he083"
+    ]
+  },
+  {
+    "id": "he098",
+    "name": "KHALEED",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/d2/Hero981-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Damage/Regen"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he066",
+      "he122",
+      "he104"
+    ]
+  },
+  {
+    "id": "he099",
+    "name": "BARATS",
+    "role": "Tank",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1a/Hero991-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Damage/Crowd Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he015",
+      "he046",
+      "he003"
+    ]
+  },
+  {
+    "id": "he100",
+    "name": "BRODY",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/12/Hero1001-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 30,
+      "mid": 60,
+      "late": 100
+    },
+    "strengths": [
+      "Burst/Finisher"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he024",
+      "he008",
+      "he070"
+    ]
+  },
+  {
+    "id": "he101",
+    "name": "YVE",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cd/Hero1011-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Burst/Poke"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he020",
+      "he099",
+      "he028"
+    ]
+  },
+  {
+    "id": "he102",
+    "name": "MATHILDA",
+    "role": "Support",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cf/Hero1021-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Initiator/Guard"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he083",
+      "he028",
+      "he086"
+    ]
+  },
+  {
+    "id": "he103",
+    "name": "PAQUITO",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/3/35/Hero1031-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Chase/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he024",
+      "he083",
+      "he008"
+    ]
+  },
+  {
+    "id": "he104",
+    "name": "GLOO",
+    "role": "Tank",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/45/Hero1041-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Regen/Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he109",
+      "he032",
+      "he053"
+    ]
+  },
+  {
+    "id": "he105",
+    "name": "BEATRIX",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a9/Hero1051-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 90,
+      "late": 80
+    },
+    "strengths": [
+      "Finisher/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he034",
+      "he060",
+      "he070"
+    ]
+  },
+  {
+    "id": "he106",
+    "name": "PHOVEUS",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/88/Hero1061-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Regen/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he089",
+      "he073",
+      "he022"
+    ]
+  },
+  {
+    "id": "he107",
+    "name": "NATAN",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/25/Hero1071-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 30,
+      "mid": 60,
+      "late": 100
+    },
+    "strengths": [
+      "Burst/Magic Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he104",
+      "he027",
+      "he050"
+    ]
+  },
+  {
+    "id": "he108",
+    "name": "AULUS",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/bf/Hero1081-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Damage/Crowd Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he076",
+      "he002",
+      "he106"
+    ]
+  },
+  {
+    "id": "he109",
+    "name": "AAMON",
+    "role": "Assassin",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/bc/Hero1091-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Chase/Magic Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he132",
+      "he123",
+      "he088"
+    ]
+  },
+  {
+    "id": "he110",
+    "name": "VALENTINA",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/62/Hero1101-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Burst/Finisher"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he083",
+      "he093",
+      "he092"
+    ]
+  },
+  {
+    "id": "he111",
+    "name": "EDITH",
+    "role": "Tank",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/3/36/Hero1111-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Control/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he073",
+      "he090",
+      "he046"
+    ]
+  },
+  {
+    "id": "he112",
+    "name": "FLORYN",
+    "role": "Support",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/20/Hero1121-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Poke/Guard"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he004",
+      "he132",
+      "he083"
+    ]
+  },
+  {
+    "id": "he113",
+    "name": "YIN",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/b5/Hero1131-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Burst/Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he034",
+      "he048",
+      "he112"
+    ]
+  },
+  {
+    "id": "he114",
+    "name": "MELISSA",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/09/Hero1141-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 30,
+      "mid": 60,
+      "late": 100
+    },
+    "strengths": [
+      "Finisher/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he020",
+      "he118",
+      "he007"
+    ]
+  },
+  {
+    "id": "he115",
+    "name": "XAVIER",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/80/Hero1151-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Damage/Guard"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he070",
+      "he092",
+      "he132"
+    ]
+  },
+  {
+    "id": "he116",
+    "name": "JULIAN",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c2/Hero1161-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Chase/Magic Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he076",
+      "he081",
+      "he083"
+    ]
+  },
+  {
+    "id": "he117",
+    "name": "FREDRINN",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f4/Hero1171-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Damage/Chase"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he104",
+      "he068",
+      "he118"
+    ]
+  },
+  {
+    "id": "he118",
+    "name": "JOY",
+    "role": "Assassin",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c1/Hero1181-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Chase/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he027",
+      "he083",
+      "he020"
+    ]
+  },
+  {
+    "id": "he119",
+    "name": "NOVARIA",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a1/Hero1191-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Burst/Poke"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he070",
+      "he096",
+      "he057"
+    ]
+  },
+  {
+    "id": "he120",
+    "name": "ARLOTT",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/22/Hero1201-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Charge/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he083",
+      "he029",
+      "he081"
+    ]
+  },
+  {
+    "id": "he121",
+    "name": "IXIA",
+    "role": "Marksman",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a2/Hero1211-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 30,
+      "mid": 60,
+      "late": 100
+    },
+    "strengths": [
+      "Finisher/Damage"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he034",
+      "he060",
+      "he112"
+    ]
+  },
+  {
+    "id": "he122",
+    "name": "NOLAN",
+    "role": "Assassin",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/e1/Hero1221-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Chase/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he034",
+      "he020",
+      "he055"
+    ]
+  },
+  {
+    "id": "he123",
+    "name": "CICI",
+    "role": "Fighter",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/65/Hero1231-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 55,
+      "mid": 95,
+      "late": 65
+    },
+    "strengths": [
+      "Damage/Regen"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he072",
+      "he002",
+      "he004"
+    ]
+  },
+  {
+    "id": "he124",
+    "name": "CHIP",
+    "role": "Support",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/94/Hero1241-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 70,
+      "mid": 80,
+      "late": 80
+    },
+    "strengths": [
+      "Support/Crowd Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he063",
+      "he064",
+      "he102"
+    ]
+  },
+  {
+    "id": "he125",
+    "name": "ZHUXIN",
+    "role": "Mage",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/05/Hero1251-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Damage/Crowd Control"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he020",
+      "he078",
+      "he104"
+    ]
+  },
+  {
+    "id": "he126",
+    "name": "SUYOU",
+    "role": "Assassin",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c4/Hero1261-icon.png",
+    "metaTier": "A",
+    "winRate": 50,
+    "powerSpikes": {
+      "early": 85,
+      "mid": 100,
+      "late": 45
+    },
+    "strengths": [
+      "Chase/Burst"
+    ],
+    "weaknesses": [
+      "Unknown"
+    ],
+    "counters": [
+      "he027",
+      "he069",
+      "he083"
+    ]
+  }
+]

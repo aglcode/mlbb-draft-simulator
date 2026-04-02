@@ -84,37 +84,85 @@
 }
 
 .dark {
-  --background: oklch(0.141 0.005 285.823);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.21 0.006 285.885);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.21 0.006 285.885);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.92 0.004 286.32);
-  --primary-foreground: oklch(0.21 0.006 285.885);
-  --secondary: oklch(0.274 0.006 286.033);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.274 0.006 286.033);
-  --muted-foreground: oklch(0.705 0.015 286.067);
-  --accent: oklch(0.274 0.006 286.033);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.552 0.016 285.938);
-  --chart-1: oklch(0.865 0.127 207.078);
-  --chart-2: oklch(0.715 0.143 215.221);
-  --chart-3: oklch(0.609 0.126 221.723);
-  --chart-4: oklch(0.52 0.105 223.128);
-  --chart-5: oklch(0.45 0.085 224.283);
-  --sidebar: oklch(0.21 0.006 285.885);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.274 0.006 286.033);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.552 0.016 285.938);
+  --background: #0a0e14;
+  --foreground: #f1f3fc;
+  --card: #151a21;
+  --card-foreground: #f1f3fc;
+  --popover: #151a21;
+  --popover-foreground: #f1f3fc;
+  --primary: #8ff5ff;
+  --primary-foreground: #005d63;
+  --secondary: #d575ff;
+  --secondary-foreground: #390050;
+  --muted: #20262f;
+  --muted-foreground: #a8abb3;
+  --accent: #8ff5ff1a;
+  --accent-foreground: #8ff5ff;
+  --destructive: #ff716c;
+  --destructive-foreground: #490006;
+  --border: #8ff5ff1a;
+  --input: #000000;
+  --ring: #8ff5ff;
+  --radius: 0;
+  
+  /* Custom Cyberpunk Colors */
+  --surface-low: #0f141a;
+  --surface-container: #151a21;
+  --surface-high: #1b2028;
+  --surface-highest: #20262f;
+  --tertiary: #ffe792;
+  --tertiary-foreground: #655400;
+}
+
+.dark {
+  --background: #0a0e14;
+  --foreground: #f1f3fc;
+  --card: #151a21;
+  --card-foreground: #f1f3fc;
+  --popover: #151a21;
+  --popover-foreground: #f1f3fc;
+  --primary: #8ff5ff;
+  --primary-foreground: #005d63;
+  --secondary: #d575ff;
+  --secondary-foreground: #390050;
+  --muted: #20262f;
+  --muted-foreground: #a8abb3;
+  --accent: #8ff5ff1a;
+  --accent-foreground: #8ff5ff;
+  --destructive: #ff716c;
+  --destructive-foreground: #490006;
+  --border: #8ff5ff1a;
+  --input: #000000;
+  --ring: #8ff5ff;
+  --radius: 0;
+}
+
+@layer utilities {
+  .glow-primary {
+    box-shadow: 0 0 15px rgba(143, 245, 255, 0.3);
+  }
+  .glow-tertiary {
+    box-shadow: 0 0 15px rgba(255, 231, 146, 0.2);
+  }
+  .glass-panel {
+    background: rgba(32, 38, 47, 0.6);
+    backdrop-filter: blur(12px);
+  }
+  .vertical-light-leak {
+    background: linear-gradient(to right, rgba(143, 245, 255, 0.05), transparent);
+  }
+  .scanning-line {
+    background: linear-gradient(to bottom, transparent, #8ff5ff, transparent);
+    height: 2px;
+    width: 100%;
+    position: absolute;
+    animation: scan 3s linear infinite;
+  }
+}
+
+@keyframes scan {
+  0% { top: 0; }
+  100% { top: 100%; }
 }
 
 @layer base {

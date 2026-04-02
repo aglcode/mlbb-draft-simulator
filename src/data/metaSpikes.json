@@ -1,0 +1,10 @@
+{
+  "Lancelot": { "early": 8, "mid": 9, "late": 4 },
+  "Aldous": { "early": 2, "mid": 5, "late": 10 },
+  "Fanny": { "early": 10, "mid": 7, "late": 3 },
+  "Tigreal": { "early": 6, "mid": 8, "late": 9 },
+  "Gusion": { "early": 9, "mid": 10, "late": 5 },
+  "Granger": { "early": 8, "mid": 6, "late": 5 },
+  "Miya": { "early": 3, "mid": 6, "late": 10 },
+  "Beatrix": { "early": 7, "mid": 9, "late": 8 }
+}
