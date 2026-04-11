@@ -1,5 +1,6 @@
 import { create } from 'zustand';
 import { Hero, Player, DraftPhase, DraftState, DraftTurn, TeamAnalysis, HeroRole } from '../types/draft';
+import { User } from '@supabase/supabase-js';
 import heroesData from '../data/heroes.json';
 import { fetchHeroTrends, fetchHeroCounters } from '@/utils/mlbbApi';
 
@@ -15,6 +16,10 @@ interface DraftStore extends DraftState {
   setRoleFilter: (role: HeroRole | 'All') => void;
   tickTimer: () => void;
   resetDraft: () => void;
+  user: User | null;
+  isGuest: boolean;
+  setAuth: (user: User | null) => void;
+  setGuestMode: (active: boolean) => void;
 }
 
 const DRAFT_SEQUENCE: DraftTurn[] = [
@@ -84,6 +89,11 @@ export const useDraftStore = create<DraftStore>((set, get) => ({
   blueAnalysis: INITIAL_ANALYSIS,
   redAnalysis: INITIAL_ANALYSIS,
   isLoadingStats: false,
+  user: null,
+  isGuest: false,
+
+  setAuth: (user) => set({ user }),
+  setGuestMode: (active) => set({ isGuest: active }),
 
   selectHero: async (heroId) => {
     // All stats are pre-seeded in heroes.json — just update selection instantly.

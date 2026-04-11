@@ -36,11 +36,14 @@ export const HeroInfoSidebar: React.FC = () => {
   const { heroes, selectedHeroId, isLoadingStats } = useDraftStore();
   const hero = heroes.find((h: Hero) => h.id === selectedHeroId);
 
-  const powerData = hero ? [
-    { name: 'Early', value: hero.powerSpikes.early },
-    { name: 'Mid', value: hero.powerSpikes.mid },
-    { name: 'Late', value: hero.powerSpikes.late },
-  ] : [];
+  const powerData = React.useMemo(() => {
+    if (!hero) return [];
+    return [
+      { name: 'Early', value: hero.powerSpikes.early },
+      { name: 'Mid', value: hero.powerSpikes.mid },
+      { name: 'Late', value: hero.powerSpikes.late },
+    ];
+  }, [hero?.id, hero?.powerSpikes]);
 
   return (
     <div className="w-80 flex flex-col gap-6 glass-panel border border-primary/5 p-5 min-h-0">
