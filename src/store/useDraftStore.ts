@@ -1,6 +1,5 @@
 import { create } from 'zustand';
-import { Hero, Player, DraftPhase, DraftState, DraftTurn, TeamAnalysis, HeroRole } from '../types/draft';
-import { User } from '@supabase/supabase-js';
+import { Hero, Player, DraftPhase, DraftState, DraftTurn, TeamAnalysis, HeroRole, TeamResult } from '../types/draft';
 import heroesData from '../data/heroes.json';
 import { fetchHeroTrends, fetchHeroCounters } from '@/utils/mlbbApi';
 
@@ -16,10 +15,8 @@ interface DraftStore extends DraftState {
   setRoleFilter: (role: HeroRole | 'All') => void;
   tickTimer: () => void;
   resetDraft: () => void;
-  user: User | null;
-  isGuest: boolean;
-  setAuth: (user: User | null) => void;
-  setGuestMode: (active: boolean) => void;
+  finishDraft: () => void;
+  isHeroLocked: (heroId: string) => boolean;
 }
 
 const DRAFT_SEQUENCE: DraftTurn[] = [
@@ -89,19 +86,21 @@ export const useDraftStore = create<DraftStore>((set, get) => ({
   blueAnalysis: INITIAL_ANALYSIS,
   redAnalysis: INITIAL_ANALYSIS,
   isLoadingStats: false,
-  user: null,
-  isGuest: false,
-
-  setAuth: (user) => set({ user }),
-  setGuestMode: (active) => set({ isGuest: active }),
+  finalResults: null,
 
   selectHero: async (heroId) => {
-    // All stats are pre-seeded in heroes.json — just update selection instantly.
-    // The runtime API fetch path has been removed in favor of the build-time seed script.
+    if (!heroId) {
+      set({ selectedHeroId: null });
+      return;
+    }
+    
+    if (get().isHeroLocked(heroId)) return;
     set({ selectedHeroId: heroId });
   },
 
   lockInHero: (heroId) => set((state) => {
+    if (state.isHeroLocked(heroId)) return state;
+
     const turn = DRAFT_SEQUENCE[state.currentTurnIndex];
     const blueTeam = [...state.blueTeam];
     const redTeam = [...state.redTeam];
@@ -127,12 +126,29 @@ export const useDraftStore = create<DraftStore>((set, get) => ({
     const blueAnalysis = calculateAnalysis(blueTeam, redTeam, state.heroes);
     const redAnalysis = calculateAnalysis(redTeam, blueTeam, state.heroes);
 
+    let finalResults = null;
+    if (isFinished) {
+      const calculateFinal = (analysis: TeamAnalysis): TeamResult => {
+        const score = Math.round(analysis.synergyScore);
+        let tier = 'B';
+        if (score >= 90) tier = 'SS';
+        else if (score >= 75) tier = 'S';
+        else if (score >= 60) tier = 'A';
+        return { score, tier };
+      };
+      finalResults = {
+        blue: calculateFinal(blueAnalysis),
+        red: calculateFinal(redAnalysis)
+      };
+    }
+
     return {
       blueTeam, redTeam, blueBans, redBans, blueAnalysis, redAnalysis,
       currentTurnIndex: nextIndex,
       currentPhase: isFinished ? 'FINISHED' : (nextTurn?.action === 'BAN' ? 'BANNING' : 'SELECTING'),
       timeLeft: 30,
-      selectedHeroId: null
+      selectedHeroId: null,
+      finalResults
     };
   }),
 
@@ -140,11 +156,41 @@ export const useDraftStore = create<DraftStore>((set, get) => ({
   setRoleFilter: (role) => set({ activeRoleFilter: role }),
   tickTimer: () => set((state) => ({ timeLeft: Math.max(0, state.timeLeft - 1) })),
   
+  finishDraft: () => set((state) => {
+    const calculateFinal = (analysis: TeamAnalysis): TeamResult => {
+      // Convert synergy score (0-100) to a more balanced final score
+      // Synergy score in calculateAnalysis is Math.min(100, score * 2)
+      const score = Math.round(analysis.synergyScore);
+      let tier = 'B';
+      if (score >= 90) tier = 'SS';
+      else if (score >= 75) tier = 'S';
+      else if (score >= 60) tier = 'A';
+      return { score, tier };
+    };
+
+    return {
+      currentPhase: 'FINISHED',
+      finalResults: {
+        blue: calculateFinal(state.blueAnalysis),
+        red: calculateFinal(state.redAnalysis)
+      }
+    };
+  }),
+
   resetDraft: () => set({
     currentPhase: 'BANNING', currentTurnIndex: 0, timeLeft: 30,
     blueTeam: Array.from({ length: 5 }, (_, i) => ({ id: `blue-${i}`, name: `BLUE_PLAYER_${i + 1}`, slotNumber: i + 1, selectedHeroId: null, isPicking: i === 0 && DRAFT_SEQUENCE[0].playerIndex === i })),
     redTeam: Array.from({ length: 5 }, (_, i) => ({ id: `red-${i}`, name: `RED_PLAYER_${i + 1}`, slotNumber: i + 1, selectedHeroId: null, isPicking: false })),
     blueBans: [], redBans: [], selectedHeroId: INITIAL_HERO, searchQuery: '', activeRoleFilter: 'All',
-    blueAnalysis: INITIAL_ANALYSIS, redAnalysis: INITIAL_ANALYSIS
+    blueAnalysis: INITIAL_ANALYSIS, redAnalysis: INITIAL_ANALYSIS,
+    finalResults: null
   }),
+
+  isHeroLocked: (heroId) => {
+    const state = get();
+    const isBanned = state.blueBans.includes(heroId) || state.redBans.includes(heroId);
+    const isPicked = state.blueTeam.some(p => p.selectedHeroId === heroId) || 
+                     state.redTeam.some(p => p.selectedHeroId === heroId);
+    return isBanned || isPicked;
+  },
 }));

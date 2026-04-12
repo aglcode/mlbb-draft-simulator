@@ -6,10 +6,11 @@ import { TopGauges } from '@/components/draft/TopGauges';
 import { TeamPanel } from '@/components/draft/TeamPanel';
 import { HeroGrid } from '@/components/draft/HeroGrid';
 import { HeroInfoSidebar } from '@/components/draft/HeroInfoSidebar';
+import { DraftResultView } from '@/components/draft/DraftResultView';
 import { useDraftStore } from '@/store/useDraftStore';
 
 export default function DraftPage() {
-  const { blueTeam, redTeam, blueBans, redBans } = useDraftStore();
+  const { blueTeam, redTeam, blueBans, redBans, currentPhase } = useDraftStore();
   const [mounted, setMounted] = React.useState(false);
 
   useEffect(() => {
@@ -39,13 +40,15 @@ export default function DraftPage() {
         {/* INFO PANEL (Right Sidebar) */}
         <HeroInfoSidebar />
 
-        {/* RED TEAM (Right) */}
         <TeamPanel 
           side="red" 
           players={redTeam} 
           bannedHeroes={redBans} 
         />
       </div>
+
+      {/* Draft Results Overlay */}
+      {currentPhase === 'FINISHED' && <DraftResultView />}
     </DraftLayout>
   );
 }

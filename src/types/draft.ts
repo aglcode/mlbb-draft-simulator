@@ -46,6 +46,11 @@ export interface TeamAnalysis {
 
 export type DraftPhase = 'BANNING' | 'SELECTING' | 'FINISHED';
 
+export interface TeamResult {
+  score: number;
+  tier: string;
+}
+
 export interface DraftState {
   currentPhase: DraftPhase;
   currentTurnIndex: number;
@@ -59,4 +64,5 @@ export interface DraftState {
   activeRoleFilter: HeroRole | 'All';
   blueAnalysis: TeamAnalysis;
   redAnalysis: TeamAnalysis;
+  finalResults: { blue: TeamResult; red: TeamResult } | null;
 }

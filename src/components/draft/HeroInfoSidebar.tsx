@@ -4,14 +4,15 @@ import React from 'react';
 import { Hero } from '@/types/draft';
 import { useDraftStore } from '@/store/useDraftStore';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ShieldCheck, Zap, HeartOff } from 'lucide-react';
+import { Zap, HeartOff } from 'lucide-react';
+import { RoleIcon } from '@/components/ui/RoleIcon';
 import { cn } from '@/lib/utils';
-import { 
-  LineChart, 
-  Line, 
-  XAxis, 
-  YAxis, 
-  Tooltip, 
+import {
+  LineChart,
+  Line,
+  XAxis,
+  YAxis,
+  Tooltip,
   ResponsiveContainer,
 } from 'recharts';
 
@@ -63,12 +64,12 @@ export const HeroInfoSidebar: React.FC = () => {
                 <h2 className="text-2xl font-heading font-black text-foreground tracking-tight">
                   {hero.name}
                 </h2>
-                <ShieldCheck className="w-6 h-6 text-primary" />
+                <RoleIcon role={hero.role} className="w-8 h-8 opacity-90" />
               </div>
               <div className="text-[10px] font-heading text-primary/60 tracking-widest uppercase font-bold flex items-center gap-2">
-                META TIER: {hero.metaTier} • 
+                META TIER: {hero.metaTier} •
                 {isLoadingStats ? (
-                  <motion.div 
+                  <motion.div
                     animate={{ opacity: [0.3, 0.6, 0.3] }}
                     transition={{ repeat: Infinity, duration: 1.5 }}
                     className="h-3 w-16 bg-primary/20 rounded-sm"
@@ -84,17 +85,17 @@ export const HeroInfoSidebar: React.FC = () => {
               <div className="text-[10px] font-heading font-bold text-muted-foreground uppercase tracking-[0.2em]">Power Spikes</div>
               <div className="h-32 w-full">
                 <ResponsiveContainer width="100%" height="100%">
-                  <LineChart 
+                  <LineChart
                     data={powerData}
                     margin={{ top: 10, right: 25, left: 25, bottom: 20 }}
                   >
-                    <XAxis 
-                      dataKey="name" 
+                    <XAxis
+                      dataKey="name"
                       axisLine={false}
                       tickLine={false}
-                      tick={{ 
-                        fill: 'rgba(156, 163, 175, 0.5)', 
-                        fontSize: 8, 
+                      tick={{
+                        fill: 'rgba(156, 163, 175, 0.5)',
+                        fontSize: 8,
                         fontWeight: 900,
                         fontFamily: 'var(--font-heading)'
                       }}
@@ -103,10 +104,10 @@ export const HeroInfoSidebar: React.FC = () => {
                     <YAxis hide domain={[0, 100]} />
                     <Tooltip content={<CustomTooltip />} cursor={{ stroke: '#00f2ff', strokeWidth: 1, strokeDasharray: '4 4' }} />
                     {/* Shadow line for glow (rendered beneath) */}
-                    <Line 
-                      type="monotone" 
-                      dataKey="value" 
-                      stroke="#00f2ff" 
+                    <Line
+                      type="monotone"
+                      dataKey="value"
+                      stroke="#00f2ff"
                       strokeWidth={8}
                       strokeOpacity={0.1}
                       dot={false}
@@ -114,10 +115,10 @@ export const HeroInfoSidebar: React.FC = () => {
                       isAnimationActive={true}
                       animationDuration={1000}
                     />
-                    <Line 
-                      type="monotone" 
-                      dataKey="value" 
-                      stroke="#00f2ff" 
+                    <Line
+                      type="monotone"
+                      dataKey="value"
+                      stroke="#00f2ff"
                       strokeWidth={3}
                       dot={{ r: 4, fill: '#00f2ff', strokeWidth: 2, stroke: '#0a0e14' }}
                       activeDot={{ r: 6, fill: '#00f2ff', strokeWidth: 0 }}
@@ -157,7 +158,7 @@ export const HeroInfoSidebar: React.FC = () => {
                   /* Counter Skeletons */
                   [1, 2, 3].map((i) => (
                     <div key={i} className="flex-1 flex flex-col items-center gap-1">
-                      <motion.div 
+                      <motion.div
                         animate={{ opacity: [0.2, 0.4, 0.2] }}
                         transition={{ repeat: Infinity, duration: 1.5, delay: i * 0.2 }}
                         className="w-full aspect-square bg-surface-container-highest border border-secondary/10"
@@ -172,10 +173,10 @@ export const HeroInfoSidebar: React.FC = () => {
                       <div key={idx} className="flex-1 flex flex-col items-center gap-1 min-w-0">
                         <div className="w-full aspect-square bg-surface-container-highest border border-secondary/30 relative overflow-hidden group">
                           {counterHero ? (
-                            <img 
-                              src={counterHero.imageUrl} 
-                              className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" 
-                              alt={counterHero.name} 
+                            <img
+                              src={counterHero.imageUrl}
+                              className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all"
+                              alt={counterHero.name}
                             />
                           ) : (
                             <div className="absolute inset-0 flex items-center justify-center">

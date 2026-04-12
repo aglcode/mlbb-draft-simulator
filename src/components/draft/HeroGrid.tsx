@@ -6,11 +6,15 @@ import { useDraftStore } from '@/store/useDraftStore';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Input } from '@/components/ui/input';
 import { ScrollArea } from '@/components/ui/scroll-area';
-import { Star, Search } from 'lucide-react';
+import { Star, Search, XCircle, Shield } from 'lucide-react';
+import { RoleIcon } from '@/components/ui/RoleIcon';
 import { cn } from '@/lib/utils';
 
 export const HeroGrid: React.FC = () => {
-  const { heroes, selectedHeroId, selectHero, lockInHero, searchQuery, searchHeroes, activeRoleFilter, setRoleFilter, blueTeam, redTeam, currentTurnIndex, currentPhase } = useDraftStore();
+  const { 
+    heroes, selectedHeroId, selectHero, lockInHero, searchQuery, searchHeroes, 
+    activeRoleFilter, blueTeam, redTeam, blueBans, redBans, isHeroLocked, currentPhase 
+  } = useDraftStore();
 
   const filteredHeroes = useMemo(() => {
     return heroes.filter((hero: Hero) => {
@@ -51,21 +55,28 @@ export const HeroGrid: React.FC = () => {
         <ScrollArea className="h-full pr-4 custom-scrollbar">
           <div className="grid grid-cols-5 gap-3 pb-32"> {/* Added pb-32 to allow scrolling past the button */}
             <AnimatePresence>
-              {filteredHeroes.map((hero: Hero) => (
-                <motion.div
-                  key={hero.id}
-                  initial={{ opacity: 0, scale: 0.98 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  exit={{ opacity: 0, scale: 0.98 }}
-                  transition={{ duration: 0.3, ease: [0.23, 1, 0.32, 1] }}
-                  onClick={() => selectHero(hero.id)}
-                  className={cn(
-                    "relative aspect-[3/4] bg-surface-container-high group cursor-pointer border transition-all duration-200 overflow-hidden",
-                    selectedHeroId === hero.id
-                      ? "border-primary glow-primary"
-                      : "border-border/10 hover:border-primary/50"
-                  )}
-                >
+              {filteredHeroes.map((hero: Hero) => {
+                const isLocked = isHeroLocked(hero.id);
+                const isBanned = blueBans.includes(hero.id) || redBans.includes(hero.id);
+                const bluePicked = blueTeam.some(p => p.selectedHeroId === hero.id);
+                const redPicked = redTeam.some(p => p.selectedHeroId === hero.id);
+
+                return (
+                  <motion.div
+                    key={hero.id}
+                    initial={{ opacity: 0, scale: 0.98 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0, scale: 0.98 }}
+                    transition={{ duration: 0.3, ease: [0.23, 1, 0.32, 1] }}
+                    onClick={() => !isLocked && selectHero(hero.id)}
+                    className={cn(
+                      "relative aspect-[3/4] bg-surface-container-high group cursor-pointer border transition-all duration-200 overflow-hidden",
+                      selectedHeroId === hero.id
+                        ? "border-primary glow-primary"
+                        : "border-border/10 hover:border-primary/50",
+                      isLocked && "opacity-30 grayscale pointer-events-none border-none shadow-none"
+                    )}
+                  >
                   <img
                     src={hero.imageUrl}
                     className={cn(
@@ -78,8 +89,11 @@ export const HeroGrid: React.FC = () => {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
 
                   <div className="absolute bottom-2 left-2 right-2">
-                    <div className="text-[8px] font-heading font-black text-primary bg-primary/10 px-1 inline-block mb-1 uppercase tracking-tighter">
-                      {hero.role}
+                    <div className="flex items-center gap-1 mb-1">
+                      <RoleIcon role={hero.role} className="w-3 h-3 opacity-100" />
+                      <div className="text-[8px] font-heading font-black text-primary bg-primary/10 px-1 inline-block uppercase tracking-tighter">
+                        {hero.role}
+                      </div>
                     </div>
                     <div className="text-xs font-heading font-black text-foreground truncate">
                       {hero.name}
@@ -93,11 +107,29 @@ export const HeroGrid: React.FC = () => {
                   )}
 
                   {/* Recommendation glow for missing roles */}
-                  {activeRoleFilter !== 'All' && hero.role === activeRoleFilter && (
+                  {activeRoleFilter !== 'All' && hero.role === activeRoleFilter && !isLocked && (
                     <div className="absolute inset-0 border-2 border-primary/20 animate-pulse pointer-events-none" />
                   )}
+
+                  {/* Locking Overlays */}
+                  {isBanned && (
+                    <div className="absolute inset-0 z-20 flex items-center justify-center bg-black/40">
+                      <XCircle className="w-8 h-8 text-destructive animate-in zoom-in duration-300" />
+                    </div>
+                  )}
+                  {bluePicked && (
+                    <div className="absolute inset-0 z-20 flex items-center justify-center bg-blue-500/10">
+                      <Shield className="w-8 h-8 text-blue-500 opacity-80 animate-in zoom-in duration-300" />
+                    </div>
+                  )}
+                  {redPicked && (
+                    <div className="absolute inset-0 z-20 flex items-center justify-center bg-red-500/10">
+                      <Shield className="w-8 h-8 text-red-500 opacity-80 animate-in zoom-in duration-300" />
+                    </div>
+                  )}
                 </motion.div>
-              ))}
+              );
+            })}
             </AnimatePresence>
           </div>
         </ScrollArea>

@@ -5,14 +5,11 @@ import { useRouter } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 import { useDraftStore } from '@/store/useDraftStore';
-import { LoginModal } from '@/components/auth/LoginModal';
 import { Shield, Zap, Target, Swords, Trophy, Activity } from 'lucide-react';
 import { Spinner } from '@/components/ui/spinner';
 
 export default function LandingPage() {
   const router = useRouter();
-  const { setGuestMode } = useDraftStore();
-  const [isLoginOpen, setIsLoginOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -27,8 +24,7 @@ export default function LandingPage() {
     );
   }
 
-  const handleGuestEntry = () => {
-    setGuestMode(true);
+  const handleStartDraft = () => {
     router.push('/draft');
   };
 
@@ -113,23 +109,23 @@ export default function LandingPage() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 1 }}
-          className="flex flex-col items-center gap-6 w-full max-w-sm"
+          className="flex flex-col items-center gap-6 w-full max-w-md"
         >
           <Button
-            onClick={() => setIsLoginOpen(true)}
-            className="w-full h-16 bg-primary text-primary-foreground font-heading font-black tracking-[0.3em] uppercase transition-all duration-300 hover:scale-105 hover:glow-primary relative overflow-hidden group rounded-none"
+            onClick={handleStartDraft}
+            className="w-full h-20 bg-primary text-primary-foreground font-heading font-black tracking-[0.5em] text-xl uppercase transition-all duration-300 hover:scale-105 hover:glow-primary relative overflow-hidden group rounded-none"
           >
             <div className="absolute inset-0 bg-white/10 translate-y-full group-hover:translate-y-0 transition-transform duration-300" />
-            <span className="relative z-10">LOGIN TO SAVE</span>
+            <span className="relative z-10 flex items-center gap-4">
+              START DRAFT <Activity className="w-6 h-6 animate-pulse" />
+            </span>
           </Button>
 
-          <Button
-            onClick={handleGuestEntry}
-            variant="outline"
-            className="w-full h-16 border-primary/20 text-primary font-heading font-black tracking-[0.3em] uppercase transition-all duration-300 hover:bg-primary/10 hover:border-primary rounded-none"
-          >
-            QUICK DRAFT (GUEST)
-          </Button>
+          <div className="flex items-center gap-4 text-[10px] font-heading font-bold text-muted-foreground/40 tracking-[0.3em] uppercase">
+            <div className="h-[1px] w-8 bg-current" />
+            ANONYMOUS_ACCESS_ENABLED
+            <div className="h-[1px] w-8 bg-current" />
+          </div>
         </motion.div>
 
         {/* Footer Credit */}
@@ -149,8 +145,7 @@ export default function LandingPage() {
 
       </main>
 
-      {/* Auth UI */}
-      <LoginModal isOpen={isLoginOpen} onClose={() => setIsLoginOpen(false)} />
+      {/* Auth UI removed */}
 
       {/* Background Scanning Texture Overlay */}
       <div className="fixed inset-0 pointer-events-none z-[100] opacity-[0.03] scanning-line-pattern"></div>
